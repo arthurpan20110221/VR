@@ -31,10 +31,10 @@ var APP_DATA = {
       "linkHotspots": [],
       "infoHotspots": [
         {
-          "yaw": 0.5811963813084162,
-          "pitch": -0.6859748451213008,
+          "yaw": 0.6006918719921011,
+          "pitch": -0.65435882285513,
           "title": "東京六本木東京鐵塔",
-          "text": "<p class=\"MsoNormal\"><strong><span style=\"font-family:&quot;新細明體&quot;,serif;mso-ascii-theme-font:\nminor-fareast;mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:minor-fareast;\nmso-bidi-font-family:Arial;font-weight:normal\">東京鐵塔<!--TgQPHd|||[]--></span><!--TgQPHd|||[]--></strong><span style=\"font-family:&quot;新細明體&quot;,serif;mso-ascii-theme-font:minor-fareast;mso-fareast-theme-font:\nminor-fareast;mso-hansi-theme-font:minor-fareast\"><!--TgQPHd|||[]--></span>高<span lang=\"EN-US\"> 333 </span>公尺，位於東京都港區芝公園，於<span lang=\"EN-US\"> 1958 </span>年竣工並開放。它以格狀結構與橘白配色聞名，象徵日本戰後復甦與城市現代化進程。</p><p class=\"MsoNormal\"><br></p>"
+          "text": "<span style=\"color: rgb(18, 18, 18); font-family: &quot;Noto Serif TC&quot;, serif; font-size: 18px; text-align: justify; background-color: rgb(255, 255, 255);\">東京鐵塔高聳於東京天際線，以其獨特的外觀、日本傳統建築與現代設計的完美融合吸引著遊客。東京鐵塔於 1958 年竣工，見證了東京轉變為充滿活力的大都市，同時保留了城市的文化根源。</span><div><span style=\"color: rgb(18, 18, 18); font-family: &quot;Noto Serif TC&quot;, serif; font-size: 18px; text-align: justify; background-color: rgb(255, 255, 255);\"><br></span></div>"
         }
       ]
     }
